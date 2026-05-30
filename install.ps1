@@ -6,5 +6,8 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
-Write-Host "CodeGraph installed successfully." -ForegroundColor Green
+Write-Host "Configuring MCP connections for Codex and other AI agents..." -ForegroundColor Cyan
+codegraph install -t auto -l global -y
+
+Write-Host "CodeGraph installed and MCP connections secured successfully." -ForegroundColor Green
 Write-Host "Please ensure you run 'codegraph init -i' in any project directory you wish to index." -ForegroundColor Yellow
